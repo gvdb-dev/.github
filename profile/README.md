@@ -8,7 +8,7 @@ gvdb is a small indie app studio in Singapore: Mac apps, open data and tools for
 | --- | --- | --- |
 | [VoxCarrel](https://gvdb.dev/apps/voxcarrel/) | Every ebook, audiobook and comic you own, in one Mac library | Available, [open source](https://github.com/gemglobalventures/voxcarrel) |
 | [MarketBell](https://gvdb.dev/apps/marketbell/) | Exchange hours, holidays and early closes in your Mac menu bar | In review |
-| [Team Zone](https://gvdb.dev/apps/team-zone/) | World clock and public holidays for teams spread across countries | Coming soon |
+| [Off Today](https://gvdb.dev/apps/off-today/) | World clock and public holidays for teams spread across countries | Coming soon |
 
 ## Find out more
 
