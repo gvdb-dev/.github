@@ -1,6 +1,6 @@
 # gvdb
 
-gvdb is a small indie app studio in Singapore: Mac apps, open data and tools for AI assistants, alongside go-to-market work for technology vendors.
+gvdb is a small indie app studio in Singapore: Mac apps, open data and tools for AI assistants, alongside go-to-market help for technology and AI companies.
 
 ## Your own books
 
